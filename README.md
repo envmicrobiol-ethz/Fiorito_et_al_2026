@@ -1,5 +1,5 @@
 # Fiorito et al. 2026 - Conserved candidate extracellular electron transfer machinery is widespread and transcriptionally active across deep peat profiles
-This repository contains bioinformatic analyses and figure-generation scripts for Fiorito et al. 2026 Nat Commun (2026). https://doi.org/10.1038/s41467-026-80363-5
+This repository contains bioinformatic analyses and figure-generation scripts for Fiorito et al. Nat Commun (2026). https://doi.org/10.1038/s41467-026-80363-5
 
 
 ## Repository structure
